@@ -1,0 +1,35 @@
+# CVLance
+
+AI-Powered Career Intelligence Platform
+
+CVLance is a smart ATS-based resume screening system that analyzes resumes, detects technical skills, calculates ATS scores, and provides personalized feedback based on selected job roles.
+
+## Features
+
+- ATS Score Analysis
+- Skill Detection
+- Missing Skill Suggestions
+- Resume Feedback System
+- Modern Dark UI
+
+## Technologies Used
+
+- Python
+- Flask
+- HTML
+- CSS
+- PyPDF2
+
+## How It Works
+
+1. Upload Resume PDF
+2. Select Job Role
+3. Analyze Resume
+4. Get ATS Score & Feedback
+
+## Future Enhancements
+
+- AI-Based Recommendations
+- Resume Improvement Suggestions
+- Deployment Support
+- NLP Enhancement
